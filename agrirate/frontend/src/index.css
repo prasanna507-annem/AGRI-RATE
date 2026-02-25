@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { font-family: 'DM Sans', sans-serif; }
+.tel { font-family: 'Noto Sans Telugu', sans-serif; }
+body { background: #f6f8ff; }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-thumb { background: #c7d7f0; border-radius: 10px; }
